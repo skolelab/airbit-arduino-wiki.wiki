@@ -1,9 +1,6 @@
-Dette er en webside med dokumentasjon til **air:bit &ndash; Et forskningsproskekt om luftforurensing** av [Skolelaboratoriet i realfag og teknologi ved UiT Norges arktiske universitet][skolelab]
+The Wiki pages for this repository are now hosted on http://airbit.uit.no/public/wiki
 
-Under **[Guider][guides]** finner du steg-for-steg beskrivelser på hvordan man bygger og lodder sammen måleboksen, informasjon om de ulike sensorene og hvordan man programmerer måleboksen og sensorene.
+All further development of the wiki-pages has been moved to the `wiki` subfolder
+of the https://github.com/fjukstad/luft repository: https://github.com/fjukstad/luft/tree/master/wiki
 
-Elevene må selv sette sammen koden til et sammenhengende program for måleboksen.
-
-[skolelab]: https://uit.no/skolelab
-
-[guides]: airbit-Guider
+Please use https://github.com/fjukstad/luft/issues for bug-fixing and issue-tracking.
